@@ -1438,3 +1438,24 @@ footer p {
     margin-top: 35px;
   }
 }
+/* PERBAIKAN POSISI HERO NOER ID */
+#home.hero-3d .hero-container {
+  align-items: center;
+  padding-top: 35px;
+  padding-bottom: 90px;
+}
+
+#home.hero-3d .hero-content {
+  transform: translateY(-45px);
+}
+
+#home.hero-3d .hero-visual {
+  transform: translateY(-35px);
+}
+
+@media (max-width: 768px) {
+  #home.hero-3d .hero-content,
+  #home.hero-3d .hero-visual {
+    transform: translateY(-15px);
+  }
+}
