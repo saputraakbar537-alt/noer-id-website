@@ -1647,3 +1647,27 @@ footer p {
     scroll-padding-top: 120px;
   }
 }
+/* Jarak hero lebih rapat (layar laptop) */
+@media (min-width: 1001px) {
+  .nx {
+    padding-top: 36px;
+    padding-bottom: 48px;
+  }
+
+  .nx h1 {
+    font-size: clamp(44px, 5vw, 84px);
+    margin: 16px 0;
+  }
+
+  .nx-actions {
+    margin-top: 22px;
+  }
+
+  .nx-cards {
+    margin-top: 36px;
+  }
+
+  .nx-photo {
+    height: 540px;
+  }
+}
