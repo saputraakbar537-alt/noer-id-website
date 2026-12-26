@@ -1671,3 +1671,28 @@ footer p {
     height: 540px;
   }
 }
+/* Kartu portfolio lebih ringkas di HP */
+@media (max-width: 768px) {
+  .portfolio-preview {
+    min-height: 200px;
+    padding: 16px;
+    gap: 18px;
+  }
+
+  .preview-content h3 {
+    font-size: 24px;
+    margin: 8px 0;
+  }
+
+  .preview-line {
+    margin: 10px 0;
+  }
+
+  .portfolio-info {
+    margin-top: 16px;
+  }
+
+  .project-number {
+    font-size: 22px;
+  }
+}
