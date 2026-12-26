@@ -1635,3 +1635,15 @@ footer p {
 .nx-card small{margin-top:6px;color:#bbb;font-size:14px}
 @media(max-width:1000px){.nx-photo{position:relative;width:auto;height:300px;margin:-60px -7vw 30px;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}.nx-cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.nx-cards{grid-template-columns:1fr}.nx-head .nx-outline{display:none}.nx-head nav{gap:16px;font-size:14px}}
+/* Menu menempel di atas (layar laptop) */
+@media (min-width: 1001px) {
+  header.nx-head {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  html {
+    scroll-padding-top: 120px;
+  }
+}
