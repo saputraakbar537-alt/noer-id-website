@@ -460,3 +460,185 @@ footer p {
   line-height: 1.9;
   max-width: 280px;
 }
+
+/* =================================
+   NOER ID — PORTFOLIO DESIGN
+================================= */
+
+#portfolio {
+  background: #101013;
+  max-width: 100% !important;
+  padding: 110px max(30px, calc((100% - 1200px) / 2)) !important;
+}
+
+.portfolio-heading {
+  max-width: 650px;
+  margin-bottom: 55px;
+}
+
+.portfolio-heading .section-label {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 18px;
+}
+
+.portfolio-heading h2 {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin-bottom: 20px;
+}
+
+.portfolio-heading > p:last-child {
+  max-width: 530px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 720px);
+}
+
+.portfolio-card {
+  padding: 15px;
+  background: #151519;
+  border: 1px solid rgba(201,164,92,0.16);
+  transition: 0.35s ease;
+}
+
+.portfolio-card:hover {
+  border-color: rgba(201,164,92,0.5);
+  transform: translateY(-5px);
+}
+
+.portfolio-preview {
+  min-height: 350px;
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  background:
+    radial-gradient(circle at 80% 45%,
+      rgba(38,58,53,0.9), transparent 40%),
+    linear-gradient(135deg, #20201e, #09090b);
+  border: 1px solid rgba(201,164,92,0.12);
+}
+
+.portfolio-preview::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  right: -65px;
+  bottom: -100px;
+  border: 1px solid rgba(201,164,92,0.25);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 30px rgba(201,164,92,0.04),
+    0 0 0 65px rgba(201,164,92,0.03);
+}
+
+.preview-top,
+.preview-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--champagne);
+  font-size: 9px;
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 1;
+}
+
+.preview-content {
+  position: relative;
+  z-index: 1;
+}
+
+.preview-content > span {
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.preview-content h3 {
+  color: var(--ivory);
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.1;
+  margin: 15px 0;
+}
+
+.preview-line {
+  width: 65px;
+  height: 2px;
+  background: var(--gold);
+  margin: 18px 0;
+}
+
+.preview-content p {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.portfolio-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  gap: 15px;
+}
+
+.portfolio-info > div > p {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.portfolio-info h3 {
+  color: var(--ivory);
+  font-size: 18px;
+}
+
+.project-number {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+.portfolio-description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-top: 12px;
+  max-width: 550px;
+}
+
+/* PORTFOLIO MOBILE */
+
+@media (max-width: 768px) {
+  #portfolio {
+    padding: 75px 22px !important;
+  }
+
+  .portfolio-preview {
+    min-height: 290px;
+    padding: 20px;
+  }
+
+  .preview-top,
+  .preview-bottom {
+    font-size: 8px;
+  }
+
+  .portfolio-info h3 {
+    font-size: 15px;
+  }
+}
