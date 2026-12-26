@@ -311,3 +311,71 @@ footer p {
   }
 }
 
+
+/* =================================
+   NOER ID — HERO PREMIUM UPGRADE
+================================= */
+
+#home {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 85% 45%,
+      rgba(38, 58, 53, 0.55),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 15% 90%,
+      rgba(201, 164, 92, 0.08),
+      transparent 35%
+    ),
+    #0B0B0D;
+}
+
+#home > p:first-child {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+#home > p:first-child::before {
+  content: "";
+  width: 35px;
+  height: 1px;
+  background: var(--gold);
+}
+
+#home h1 {
+  background: linear-gradient(
+    110deg,
+    #F4F1E9 15%,
+    #E8D6A8 55%,
+    #C9A45C 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  max-width: 900px;
+  font-weight: 700;
+}
+
+#home > p:nth-of-type(2) {
+  line-height: 1.9;
+}
+
+#home > a {
+  border-radius: 3px;
+  box-shadow: 0 8px 30px rgba(201, 164, 92, 0.12);
+}
+
+#home > a:hover {
+  box-shadow: 0 12px 35px rgba(201, 164, 92, 0.25);
+}
+
+#home::after {
+  border-color: rgba(201, 164, 92, 0.2);
+  box-shadow:
+    0 0 0 35px rgba(201, 164, 92, 0.035),
+    0 0 0 75px rgba(201, 164, 92, 0.025),
+    0 0 80px rgba(38, 58, 53, 0.2);
+}
