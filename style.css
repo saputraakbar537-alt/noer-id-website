@@ -1497,3 +1497,82 @@ footer p {
   color: #A6A39B;
   font-size: 10px;
 }
+
+/* REALISTIC LAPTOP VISUAL */
+#home.hero-3d .hero-laptop {
+  width: min(440px, 90%);
+  filter: drop-shadow(0 28px 35px rgba(0, 0, 0, 0.55));
+  perspective: 1000px;
+}
+
+#home.hero-3d .laptop-screen {
+  height: 270px;
+  padding: 10px;
+  background: linear-gradient(145deg, #777b7a, #252a29 18%, #080909 45%, #343938);
+  border: 1px solid #737875;
+  border-radius: 13px 13px 5px 5px;
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.12),
+    0 0 25px rgba(201,164,92,.10);
+}
+
+#home.hero-3d .laptop-screen-content {
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 70% 20%, rgba(201,164,92,.2), transparent 45%),
+    linear-gradient(135deg, #17221e, #080b0a 70%);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 5px;
+}
+
+#home.hero-3d .laptop-screen-content::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    rgba(255,255,255,.07) 45%,
+    transparent 62%
+  );
+  pointer-events: none;
+}
+
+#home.hero-3d .laptop-base {
+  height: 13px;
+  width: 112%;
+  margin-left: -6%;
+  background: linear-gradient(
+    to bottom,
+    #a0a5a1,
+    #454b48 35%,
+    #202422 75%,
+    #090a09
+  );
+  border-radius: 2px 2px 13px 13px;
+  box-shadow: 0 10px 18px rgba(0,0,0,.4);
+}
+
+#home.hero-3d .laptop-logo {
+  color: #D8BB7D;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -4px;
+}
+
+#home.hero-3d .laptop-screen-content strong {
+  color: #F4F1E9;
+  letter-spacing: 5px;
+}
+
+#home.hero-3d .laptop-screen-content small {
+  color: #C9A45C;
+  letter-spacing: 3px;
+  font-size: 9px;
+}
