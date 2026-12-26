@@ -1,1 +1,313 @@
 
+/* =================================
+   NOER ID — PREMIUM DIGITAL STUDIO
+================================= */
+
+:root {
+  --black: #0B0B0D;
+  --black-soft: #121216;
+  --gold: #C9A45C;
+  --champagne: #E8D6A8;
+  --ivory: #F4F1E9;
+  --muted: #A6A29A;
+  --emerald: #263A35;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--black);
+  color: var(--ivory);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* NAVIGATION */
+
+header {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  border-bottom: 1px solid rgba(201,164,92,0.15);
+}
+
+nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: var(--gold);
+}
+
+.nav-menu {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-menu a {
+  font-size: 13px;
+  color: var(--muted);
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: var(--gold);
+}
+
+/* HERO SECTION */
+
+#home {
+  min-height: 100vh;
+  padding: 180px 30px 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background:
+    radial-gradient(
+      ellipse at 80% 40%,
+      rgba(38,58,53,0.45),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #0B0B0D, #151518);
+  position: relative;
+  overflow: hidden;
+}
+
+#home::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgba(201,164,92,0.12);
+  border-radius: 50%;
+  right: 8%;
+  top: 25%;
+  box-shadow:
+    0 0 0 35px rgba(201,164,92,0.025),
+    0 0 0 75px rgba(201,164,92,0.02);
+  pointer-events: none;
+}
+
+#home > * {
+  max-width: 1200px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 1;
+}
+
+#home > p:first-child {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+#home h1 {
+  font-size: clamp(42px, 7vw, 82px);
+  line-height: 1.12;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+  max-width: 850px;
+}
+
+#home h1 br {
+  display: block;
+}
+
+#home h1 {
+  color: var(--ivory);
+}
+
+#home > p:nth-of-type(2) {
+  max-width: 550px;
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 35px;
+}
+
+#home > a {
+  width: fit-content;
+  padding: 14px 28px;
+  background: var(--gold);
+  color: var(--black);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+#home > a:hover {
+  background: var(--champagne);
+  transform: translateY(-4px);
+}
+
+/* GENERAL SECTION */
+
+section:not(#home) {
+  max-width: 1200px;
+  margin: auto;
+  padding: 110px 30px;
+}
+
+section h2 {
+  color: var(--champagne);
+  font-size: 36px;
+  margin-bottom: 22px;
+}
+
+section p {
+  color: var(--muted);
+}
+
+/* ABOUT */
+
+#about {
+  border-bottom: 1px solid rgba(201,164,92,0.15);
+}
+
+#about p {
+  max-width: 750px;
+  font-size: 17px;
+}
+
+/* SERVICES */
+
+#services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+#services h2 {
+  grid-column: 1 / -1;
+}
+
+#services article {
+  padding: 35px 28px;
+  background: var(--black-soft);
+  border: 1px solid rgba(201,164,92,0.16);
+  transition: 0.3s;
+}
+
+#services article:hover {
+  transform: translateY(-8px);
+  border-color: var(--gold);
+  background: #19191d;
+}
+
+#services article h3 {
+  color: var(--gold);
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+/* PORTFOLIO */
+
+#portfolio {
+  background: var(--black-soft);
+  max-width: 100% !important;
+  padding-left: max(30px, calc((100% - 1200px) / 2)) !important;
+  padding-right: max(30px, calc((100% - 1200px) / 2)) !important;
+}
+
+/* CONTACT */
+
+#contact {
+  text-align: center;
+}
+
+#contact p {
+  max-width: 550px;
+  margin: auto;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  border-top: 1px solid rgba(201,164,92,0.15);
+  background: #080809;
+}
+
+footer p {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 5px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+  nav {
+    padding: 20px;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-menu {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-menu a {
+    font-size: 11px;
+  }
+
+  #home {
+    padding: 190px 22px 90px;
+  }
+
+  #home h1 {
+    font-size: 46px;
+    letter-spacing: -2px;
+  }
+
+  #home::after {
+    right: -180px;
+    top: 35%;
+  }
+
+  section:not(#home) {
+    padding: 75px 22px;
+  }
+
+  section h2 {
+    font-size: 29px;
+  }
+
+  #services {
+    grid-template-columns: 1fr;
+  }
+
+  #portfolio {
+    padding-left: 22px !important;
+    padding-right: 22px !important;
+  }
+}
+
