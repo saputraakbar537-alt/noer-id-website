@@ -1459,3 +1459,41 @@ footer p {
     transform: translateY(-15px);
   }
 }
+/* IKON PROFESIONAL NOER ID */
+#home.hero-3d .floating-tech {
+  background: rgba(18, 20, 19, 0.94);
+  border: 1px solid rgba(201, 164, 92, 0.22);
+  border-radius: 12px;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+#home.hero-3d .tech-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #D7B875;
+  background: rgba(201, 164, 92, 0.09);
+  border: 1px solid rgba(201, 164, 92, 0.15);
+  border-radius: 10px;
+}
+
+#home.hero-3d .tech-icon svg {
+  width: 23px;
+  height: 23px;
+  display: block;
+}
+
+#home.hero-3d .floating-tech strong {
+  color: #F4F1E9;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#home.hero-3d .floating-tech small {
+  color: #A6A39B;
+  font-size: 10px;
+}
