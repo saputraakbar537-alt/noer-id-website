@@ -1696,3 +1696,8 @@ footer p {
     font-size: 22px;
   }
 }
+/* Dekatkan tulisan ANNASIRIYAH ISLAMIC CENTER */
+.preview-top {
+  justify-content: flex-start;
+  gap: 8px;
+}
