@@ -837,3 +837,27 @@ footer p {
     height: 52px;
   }
 }
+.whatsapp-icon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #25D366;
+  color: #FFFFFF;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 5px 25px rgba(37,211,102,0.3);
+  transition: 0.3s;
+}
+
+.whatsapp-icon svg {
+  width: 31px;
+  height: 31px;
+  display: block;
+}
+
+.floating-whatsapp:hover .whatsapp-icon {
+  transform: scale(1.1);
+  background: #20BA5A;
+}
