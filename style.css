@@ -1723,3 +1723,53 @@ footer p {
     font-size: 12px;
   }
 }
+/* Formulir konsultasi */
+.form-konsultasi {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 520px;
+  margin: 40px auto 0;
+  padding: 28px;
+  text-align: left;
+  background: #151519;
+  border: 1px solid rgba(201,164,92,0.25);
+  border-radius: 14px;
+}
+
+.form-konsultasi label {
+  color: #E8D6A8;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.form-konsultasi input,
+.form-konsultasi select,
+.form-konsultasi textarea {
+  width: 100%;
+  padding: 13px 14px;
+  font: inherit;
+  font-size: 16px;
+  color: #F4F1E9;
+  background: #0B0B0D;
+  border: 1px solid rgba(201,164,92,0.3);
+  border-radius: 8px;
+}
+
+.form-konsultasi input:focus,
+.form-konsultasi select:focus,
+.form-konsultasi textarea:focus {
+  outline: 2px solid #C9A45C;
+}
+
+.form-konsultasi button {
+  margin-top: 14px;
+  padding: 15px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #111;
+  background: linear-gradient(120deg, #f4d58a, #c99b43);
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+}
