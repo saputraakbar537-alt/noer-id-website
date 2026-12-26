@@ -1701,3 +1701,25 @@ footer p {
   justify-content: flex-start;
   gap: 8px;
 }
+/* Empat kartu jadi dua kolom di HP */
+@media (max-width: 560px) {
+  .nx .nx-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .nx .nx-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 14px;
+  }
+
+  .nx .nx-card strong {
+    font-size: 14px;
+  }
+
+  .nx .nx-card small {
+    font-size: 12px;
+  }
+}
